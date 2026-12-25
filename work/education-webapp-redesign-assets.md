@@ -4,7 +4,7 @@
 
 - Review date: 2026-08-29
 - Source: `/Volumes/ External Drive 256G/Dev2/codex/net-folding-inspection-center`
-- Safety reference: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`
+- Safety reference: `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`
 - `imagegen`: not run. No new or replacement image is required for the redesign.
 
 ## Inventory

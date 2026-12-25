@@ -350,21 +350,21 @@ Before implementation, preserve the current `git status` (`output/` remains untr
 
 The following files were read on 2026-08-30 before the continuation review:
 
-- `impeccable`: available at `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`;
+- `impeccable`: available at `~/.agents/skills/impeccable/SKILL.md`;
   `reference/new-work.md`, `reference/operate.md`, `reference/craft-floor.md`, and
   `reference/audit.md` were consulted. The independent audit pass is recorded in the audit
   document; no unsupported human approval is claimed.
-- `ui-ux-pro-max`: available at `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`.
+- `ui-ux-pro-max`: available at `~/.agents/skills/ui-ux-pro-max/SKILL.md`.
   Its local design-system search returned a light, playful educational direction and its UX
   search confirmed progress indicators, visible focus, focus-not-obscured, keyboard order,
   semantic React controls, and 44px targets. Existing project tokens remain authoritative;
   no external font or runtime package is introduced.
 - `redesign-existing-projects`: available at
-  `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`; its scan →
+  `~/.agents/skills/redesign-existing-projects/SKILL.md`; its scan →
   diagnose → targeted-fix sequence is followed without a framework rewrite.
-- `imagegen`: available at `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`; the required
+- `imagegen`: available at `~/.codex/skills/imagegen/SKILL.md`; the required
   asset-safety reference was read from
-  `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`.
+  `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`.
   No eligible general image asset exists, so generation remains not run and instructional
   SVG/Three.js geometry is retained.
 
@@ -386,7 +386,7 @@ The following files were read on 2026-08-30 before the continuation review:
 ### Planned checks
 
 ```bash
-node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/app/AppShell.tsx src/components/common/PrimaryAction.tsx src/components/common/StageProgress.tsx src/screens/IntakeScreen.tsx src/screens/PredictionScreen.tsx src/screens/FoldingScreen.tsx src/screens/DiagnosisScreen.tsx src/screens/RepairScreen.tsx src/screens/EvidenceScreen.tsx src/screens/CompletionScreen.tsx src/styles
+node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/app/AppShell.tsx src/components/common/PrimaryAction.tsx src/components/common/StageProgress.tsx src/screens/IntakeScreen.tsx src/screens/PredictionScreen.tsx src/screens/FoldingScreen.tsx src/screens/DiagnosisScreen.tsx src/screens/RepairScreen.tsx src/screens/EvidenceScreen.tsx src/screens/CompletionScreen.tsx src/styles
 npm test -- --run
 npm run lint
 npm run typecheck

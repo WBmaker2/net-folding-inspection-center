@@ -12,8 +12,8 @@
 | 출처 | 상태 | 범위와 한계 |
 | --- | --- | --- |
 | Assessment A 독립 리뷰 | 완료 | Browser skill의 DOM snapshot·스크린샷·실제 클릭 흐름, 1280×720 및 375×800. Playwright CLI는 브라우저 실행 파일 누락으로 실패 |
-| Assessment B 자동 detector | 완료 | `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles` 실행 결과 `[]`(0건) |
-| Assessment B 정식 Playwright | 차단 | `chrome-headless-shell`이 `/Users/kimhongnyeon/Library/Caches/ms-playwright/`에 없어 실행하지 않음. 브라우저 설치는 승인 없이 하지 않음 |
+| Assessment B 자동 detector | 완료 | `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles` 실행 결과 `[]`(0건) |
+| Assessment B 정식 Playwright | 차단 | `chrome-headless-shell`이 `~/Library/Caches/ms-playwright/`에 없어 실행하지 않음. 브라우저 설치는 승인 없이 하지 않음 |
 | Stage 0 preflight | 통과 | `work/elementary-webapp-ux-bootstrap.md`, 필수 런타임 ready. `ui-ux-pro-max`는 filesystem-only라 자동 specialist로 호출하지 않음 |
 | 역사적 화면 캡처 | 참고만 | 기존 `output/`의 2026-08-28 캡처에서 raw `F3`, 좌표, 모바일 표 클리핑을 관찰했지만 현재 릴리스 증거로 주장하지 않음 |
 

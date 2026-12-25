@@ -50,5 +50,5 @@ in-app Playwright 브라우저로 실제 DOM과 상태를 확인했습니다.
 
 ## Formal E2E limitation
 
-`npm run test:e2e`는 21개 테스트 모두 실행 시도했으나, 호스트에 Playwright Chromium 실행 파일이 없어 `browserType.launch` 단계에서 중단되었습니다. 오류 경로는 `/Users/kimhongnyeon/Library/Caches/ms-playwright/chromium_headless_shell-1234/.../chrome-headless-shell`이며, 브라우저 설치는 수행하지 않았습니다. 따라서 formal CLI E2E는 **차단됨**, 위 in-app 브라우저와 Vitest 결과는 **통과**로 분리합니다.
+`npm run test:e2e`는 21개 테스트 모두 실행 시도했으나, 호스트에 Playwright Chromium 실행 파일이 없어 `browserType.launch` 단계에서 중단되었습니다. 오류 경로는 `~/Library/Caches/ms-playwright/chromium_headless_shell-1234/.../chrome-headless-shell`이며, 브라우저 설치는 수행하지 않았습니다. 따라서 formal CLI E2E는 **차단됨**, 위 in-app 브라우저와 Vitest 결과는 **통과**로 분리합니다.
 

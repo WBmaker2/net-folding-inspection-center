@@ -111,7 +111,7 @@ node scripts/check-file-size.mjs
 node scripts/check-offline-boundary.mjs
 → src 외부 클라이언트·URL 없음
 
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles
 → [] (0건)
 
 git diff --check

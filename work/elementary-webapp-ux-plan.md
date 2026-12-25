@@ -28,7 +28,7 @@
 
 - Vite 8, React 19, TypeScript strict, Vitest + Testing Library, Playwright 설정은 기존 버전을 유지한다.
 - 새 패키지 설치 없음.
-- 자동 detector: `/Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs`를 최종 변경 후 한 번 실행한다.
+- 자동 detector: `~/.codex/skills/impeccable/scripts/detect.mjs`를 최종 변경 후 한 번 실행한다.
 - 브라우저 증거: Playwright 실행 파일이 준비된 경우에만 실행한다. 현재는 `chrome-headless-shell` 누락으로 정식 브라우저 검증이 차단되어 있으며 설치하지 않는다.
 
 ## 제품 사양 연결
@@ -202,7 +202,7 @@ node scripts/check-file-size.mjs
 node scripts/check-offline-boundary.mjs
 # 예상: 외부 네트워크 경계 위반 없음
 
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/screens src/components src/app src/styles
 # 예상: 새 UI detector finding 0건; 결과가 있으면 false positive 여부를 audit에 기록
 
 npx playwright test --project=chromium
